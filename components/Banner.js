@@ -1,0 +1,26 @@
+import React from "react";
+import WhatsappButton from '../components/common/WhatsappButton'
+
+
+
+const Banner = () => {
+  return (
+    <>
+      <section className="banner">
+      <div className="container">
+        <div className="text-content">
+          <h1>Souhaitez-vous lancer un projet avec PrimoCom ?</h1>
+       <br/>
+          <p>
+            Nous sommes prêts à vous accompagner à chaque étape, de la réflexion
+            à la réalisation.
+          </p>
+        </div>
+        <WhatsappButton/>
+      </div>
+    </section>
+    </>
+  );
+};
+
+export default Banner;

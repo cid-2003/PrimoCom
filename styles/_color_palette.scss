@@ -1,0 +1,15 @@
+$indigo: #1E88E5;    // Nouveau bleu Primocom
+$white: #ffffff;
+$dark: #1A1A1A;      // Gris très foncé (presque noir) pour le texte
+$green: #FF8C00;     // Nouvel orange Primocom
+
+$gradient: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%); // Dégradé de bleus Primocom
+$gradient2: linear-gradient(135deg, #FF8C00 0%, #F57C00 100%); // Dégradé d'oranges Primocom
+
+// Classes utilitaires (conservent les mêmes noms)
+.green {
+  color: $green; // Affichera maintenant la couleur orange (#FF8C00)
+}
+.indigo {
+  color: $indigo; // Affichera maintenant la couleur bleue (#1E88E5)
+}
